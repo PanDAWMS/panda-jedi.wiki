@@ -1,0 +1,68 @@
+## How to submit a JEDI task and drive its status
+
+### Connect to your testbed and setup the environment
+```
+cd afs/devsrv/lib/python2.4/site-packages/pandaserver/test/
+source /etc/sysconfig/panda_server
+source /etc/sysconfig/panda_jedi
+```
+
+### Create a task in DEFT
+#Run one of the two testscripts. You can edit the file and change the definition of the tasks.
+```
+python addOneTestTaskParamToDEFT.py
+python addPileTestTaskParamToDEFT.py
+```
+
+### Feed the task to JEDI
+```
+python -i /usr/lib/python2.6/site-packages/pandajedi/jeditest/taskRefinerTest.py
+```
+You can check the task and dataset were generated in the DB:
+```
+SELECT * FROM ATLAS_PANDA.JEDI_Tasks order by jeditaskid desc
+SELECT * FROM ATLAS_PANDA.JEDI_DATASETS where jeditaskid = <NEW TASK ID>
+```
+
+### Resolve the files in the datasets
+```
+python -i /usr/lib/python2.6/site-packages/pandajedi/jeditest/contentsFeederTest.py
+```
+You can check if the files were inserted in the dataset contents table:
+```
+SELECT * FROM ATLAS_PANDA.JEDI_DATASET_CONTENTS  where jeditaskid = <YOUR TASK ID>
+```
+
+### Broker the task
+```
+python -i /usr/lib/python2.6/site-packages/pandajedi/jeditest/taskBrokerTest.py
+```
+The task status should get updated.
+
+### Broker the jobs. This step is not needed when the site was specified in the task creation step
+```
+python -i /usr/lib/python2.6/site-packages/pandajedi/jeditest/jobSplitterTest.py <YOUR TASK ID> 
+```
+
+### Generate the jobs
+```
+python -i /usr/lib/python2.6/site-packages/pandajedi/jeditest/jobGeneratorTest.py atlas test y WORLD
+```
+The jobs can be seen under the jobs tables. If everything was OK, they are in jobsactive4.
+```
+SELECT * FROM ATLAS_PANDA.jobsactive4 where jeditaskid =  <YOUR JEDI_TASK_ID>
+```
+
+### Finish the jobs
+```
+python finishJob.py <YOUR PANDA_ID>
+python add.py
+python callbackDDM.py panda.jeditest.log.74ea0d3d-a3f7-4a47-971a-bded4a73da18_sub0106001826 BNL-OSG2_DATADISK
+python callbackDDM.py panda.jeditest.EVNT.98e0f3c1-cde8-41e8-9470-11b4410f0dcd_sub0106001825 BNL-OSG2_DATADISK
+python add.py
+```
+
+### Run the postProcessor to move the task from scouting to running status, once you believe the scouting phase should be done.
+```
+python -i /data/atlpan/srv/lib/python2.6/site-packages/pandajedi/jeditest/postProcessorTest.py
+```
