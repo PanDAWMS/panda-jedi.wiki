@@ -1,6 +1,4 @@
-## How to submit a JEDI task and drive its status
-
-Please also refer to the instructions on how to submit individual jobs [here](https://github.com/PanDAWMS/panda-server/wiki/Testing-PanDA-server).
+This twiki will explain how to submit a JEDI task and drive its status. Please also refer to the instructions on how to submit individual jobs [here](https://github.com/PanDAWMS/panda-server/wiki/Testing-PanDA-server).
 
 ### Connect to your testbed and setup the environment
 ```
