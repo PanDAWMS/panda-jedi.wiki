@@ -1,5 +1,7 @@
 ## How to submit a JEDI task and drive its status
 
+Please also refer to the instructions on how to submit individual jobs [here](https://github.com/PanDAWMS/panda-server/wiki/Testing-PanDA-server).
+
 ### Connect to your testbed and setup the environment
 ```
 cd afs/devsrv/lib/python2.4/site-packages/pandaserver/test/
