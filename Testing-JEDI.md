@@ -38,7 +38,7 @@ SELECT * FROM ATLAS_PANDA.JEDI_DATASET_CONTENTS  where jeditaskid = <YOUR TASK I
 ```
 python -i /usr/lib/python2.6/site-packages/pandajedi/jeditest/taskBrokerTest.py
 ```
-The task status should get updated.
+The task status should get updated to **assigning** for test/managed or **ready** for user tasks.
 
 ### Broker the jobs. This step is not needed when the site was specified in the task creation step
 ```
