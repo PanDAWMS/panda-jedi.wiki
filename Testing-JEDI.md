@@ -23,6 +23,7 @@ You can check the task and dataset were generated in the DB:
 SELECT * FROM ATLAS_PANDA.JEDI_Tasks order by jeditaskid desc
 SELECT * FROM ATLAS_PANDA.JEDI_DATASETS where jeditaskid = <NEW TASK ID>
 ```
+The task should be in status **defined**
 
 ### Resolve the files in the datasets
 ```
