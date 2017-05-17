@@ -1,5 +1,9 @@
 ### Test a TaskBuffer function
 ```
+from pandajedi.jedicore.JediTaskBufferInterface import JediTaskBufferInterface
+tb_if = JediTaskBufferInterface()
+tb_if.setupInterface()
+tb_if.FUNCTION_NAME(PARAMS)
 ```
 
 ### Test a JediDBProxy function
