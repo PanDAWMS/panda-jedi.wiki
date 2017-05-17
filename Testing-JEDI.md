@@ -8,10 +8,11 @@ source /etc/sysconfig/panda_jedi
 ```
 
 ### Create a task in DEFT
-#Run one of the two testscripts. You can edit the file and change the definition of the tasks.
+#Submit the task according to your current test needs. You can edit the file and change the definition of the tasks.
 ```
 python addOneTestTaskParamToDEFT.py
 python addPileTestTaskParamToDEFT.py
+python addAnalTask.py
 ```
 
 ### Feed the task to JEDI
