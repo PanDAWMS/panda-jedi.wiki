@@ -34,12 +34,11 @@ You can check if the files were inserted in the dataset contents table:
 ```
 SELECT * FROM ATLAS_PANDA.JEDI_DATASET_CONTENTS  where jeditaskid = <YOUR TASK ID>
 ```
-
+The task status should get updated to **assigning** for test/managed or **ready** for user tasks.
 ### Broker the task
 ```
 python -i /usr/lib/python2.6/site-packages/pandajedi/jeditest/taskBrokerTest.py
 ```
-The task status should get updated to **assigning** for test/managed or **ready** for user tasks.
 
 ### Broker the jobs. This step is not needed when the site was specified in the task creation step
 ```
