@@ -53,6 +53,7 @@ The jobs can be seen under the jobs tables. If everything was OK, they are in jo
 ```
 SELECT * FROM ATLAS_PANDA.jobsactive4 where jeditaskid =  <YOUR JEDI_TASK_ID>
 ```
+Task should have moved to **scouting** or **running**.
 
 ### Finish the jobs
 ```
