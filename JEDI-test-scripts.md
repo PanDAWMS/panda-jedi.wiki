@@ -17,7 +17,7 @@ python addAnalTask.py
 
 ### Feed the task to JEDI
 ```
-python -i /usr/lib/python2.6/site-packages/pandajedi/jeditest/taskRefinerTest.py
+python -i /usr/lib/python2.6/site-packages/pandajedi/jeditest/taskRefinerTest.py <PRODSOURCELABEL>
 ```
 You can check the task and dataset were generated in the DB:
 ```
@@ -28,7 +28,7 @@ The task should be in status **defined**
 
 ### Resolve the files in the datasets
 ```
-python -i /usr/lib/python2.6/site-packages/pandajedi/jeditest/contentsFeederTest.py
+python -i /usr/lib/python2.6/site-packages/pandajedi/jeditest/contentsFeederTest.py <PRODSOURCELABEL>
 ```
 You can check if the files were inserted in the dataset contents table:
 ```
