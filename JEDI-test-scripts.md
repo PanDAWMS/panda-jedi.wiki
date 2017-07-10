@@ -38,7 +38,7 @@ The task status should get updated to **assigning** for test/managed or **ready*
 ### Broker the task
 (Analysis tasks are not brokered)
 ```
-python -i /usr/lib/python2.6/site-packages/pandajedi/jeditest/taskBrokerTest.py
+python -i /usr/lib/python2.6/site-packages/pandajedi/jeditest/taskBrokerTest.py <PRODSOURCELABEL>
 ```
 
 ### Broker the jobs. This step is not needed when the site was specified in the task creation step
