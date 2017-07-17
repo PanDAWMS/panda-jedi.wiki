@@ -1,3 +1,9 @@
+### Source the environment
+```
+source /etc/sysconfig/panda_server
+source /etc/sysconfig/panda_jedi
+```
+
 ### Test a TaskBuffer function
 ```
 from pandajedi.jedicore.JediTaskBufferInterface import JediTaskBufferInterface
