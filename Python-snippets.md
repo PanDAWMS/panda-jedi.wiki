@@ -21,3 +21,11 @@ proxy.connect(panda_config.dbhost, panda_config.dbpasswd, panda_config.dbuser, p
 proxy.FUNCTION_NAME(PARAMS)
 ```
 
+### Interact with the DDM interface
+```
+from pandajedi.jediddm.DDMInterface import DDMInterface
+ddmIF = DDMInterface()        
+ddmIF.setupInterface()
+ddmIF = ddmIF.getInterface('atlas')
+ddmIF.listDatasetReplicas(<datasetname>)
+```
