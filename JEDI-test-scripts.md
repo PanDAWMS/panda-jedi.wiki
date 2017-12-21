@@ -40,8 +40,7 @@ The task status should get updated to **assigning** for test/managed or **ready*
 ```
 python -i /usr/lib/python2.6/site-packages/pandajedi/jeditest/taskBrokerTest.py <PRODSOURCELABEL>
 ```
-
-### Broker the jobs. This step is not needed when the site was specified in the task creation step
+### If you want to test the job brokerage without generating the jobs (i.e. you can repeat the test multiple times for the same task). This step is not needed if you are going to run the next step with job generation
 ```
 python -i /usr/lib/python2.6/site-packages/pandajedi/jeditest/jobSplitterTest.py <YOUR TASK ID> 
 ```
