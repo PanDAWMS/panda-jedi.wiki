@@ -2,7 +2,7 @@ This twiki will explain how to submit a JEDI task and drive its status. Please a
 
 ### Connect to your testbed and setup the environment
 ```
-cd afs/devsrv/lib/python2.4/site-packages/pandaserver/test/
+cd /data/atlpan/test/
 source /etc/sysconfig/panda_server
 source /etc/sysconfig/panda_jedi
 ```
@@ -17,7 +17,7 @@ python addAnalTask.py
 
 ### Feed the task to JEDI
 ```
-python -i /usr/lib/python2.6/site-packages/pandajedi/jeditest/taskRefinerTest.py <PRODSOURCELABEL>
+python -i /usr/lib/python2.7/site-packages/pandajedi/jeditest/taskRefinerTest.py <PRODSOURCELABEL>
 ```
 You can check the task and dataset were generated in the DB:
 ```
@@ -28,7 +28,7 @@ The task should be in status **defined**
 
 ### Resolve the files in the datasets
 ```
-python -i /usr/lib/python2.6/site-packages/pandajedi/jeditest/contentsFeederTest.py <PRODSOURCELABEL>
+python -i /usr/lib/python2.7/site-packages/pandajedi/jeditest/contentsFeederTest.py <PRODSOURCELABEL>
 ```
 You can check if the files were inserted in the dataset contents table:
 ```
@@ -38,19 +38,19 @@ The task status should get updated to **assigning** for test/managed or **ready*
 ### Broker the task
 (Analysis tasks are not brokered)
 ```
-python -i /usr/lib/python2.6/site-packages/pandajedi/jeditest/taskBrokerTest.py <PRODSOURCELABEL>
+python -i /usr/lib/python2.7/site-packages/pandajedi/jeditest/taskBrokerTest.py <PRODSOURCELABEL>
 ```
 Task should have moved to **ready**.
 
 ### (Optional) Split the jobs without actually generating them
 If you want to test the job brokerage without generating the jobs (i.e. you can repeat the test multiple times for the same task). This step is not needed if you are going to run the next step with job generation
 ```
-python -i /usr/lib/python2.6/site-packages/pandajedi/jeditest/jobSplitterTest.py <YOUR TASK ID> 
+python -i /usr/lib/python2.7/site-packages/pandajedi/jeditest/jobSplitterTest.py <YOUR TASK ID> 
 ```
 
 ### Generate the jobs
 ```
-python -i /usr/lib/python2.6/site-packages/pandajedi/jeditest/jobGeneratorTest.py atlas test y WORLD
+python -i /usr/lib/python2.7/site-packages/pandajedi/jeditest/jobGeneratorTest.py atlas test y WORLD
 ```
 The jobs can be seen under the jobs tables. If everything was OK, they are in jobsactive4.
 ```
@@ -69,5 +69,5 @@ python add.py
 
 ### Run the postProcessor to move the task from scouting to running status, once you believe the scouting phase should be done.
 ```
-python -i /data/atlpan/srv/lib/python2.6/site-packages/pandajedi/jeditest/postProcessorTest.py
+python -i /data/atlpan/srv/lib/python2.7/site-packages/pandajedi/jeditest/postProcessorTest.py
 ```
