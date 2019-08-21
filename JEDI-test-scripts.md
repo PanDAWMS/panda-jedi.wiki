@@ -52,8 +52,11 @@ python -i /usr/lib/python2.7/site-packages/pandajedi/jeditest/jobSplitterTest.py
 ```
 python -i /usr/lib/python2.7/site-packages/pandajedi/jeditest/jobGeneratorTest.py atlas test y WORLD
 ```
-The jobs can be seen under the jobs tables. If everything was OK, they are in jobsactive4.
+The jobs can be seen under the jobs tables. 
+* Jobs are injected via the storeJobs call into pending state (jobswaiting4 table)
+* Jobs are moved from pending to assigned/activated state (jobsactive4 table) via the reassignJobs call. This is in fact a PandaClient http call, so the PANDA_URL* env variables need to be set properly for it to work.
 ```
+SELECT * FROM ATLAS_PANDA.jobswaiting4 where jeditaskid =  <YOUR JEDI_TASK_ID>
 SELECT * FROM ATLAS_PANDA.jobsactive4 where jeditaskid =  <YOUR JEDI_TASK_ID>
 ```
 Task should have moved to **scouting** or **running**.
