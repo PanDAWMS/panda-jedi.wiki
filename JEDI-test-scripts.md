@@ -15,6 +15,11 @@ python addPileTestTaskParamToDEFT.py
 python addAnalTask.py
 ```
 
+The task should have been inserted in the DEFT DB
+```
+select * from ATLAS_DEFT.t_task order by taskid desc
+```
+
 ### Feed the task to JEDI
 ```
 python -i /usr/lib/python2.7/site-packages/pandajedi/jeditest/taskRefinerTest.py <PRODSOURCELABEL>
