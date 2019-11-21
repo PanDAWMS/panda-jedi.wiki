@@ -23,12 +23,21 @@ pip install --upgrade pip panda-server
 One needs to follow the updates of panda-server for this.
 
 
+If one needs to test with other branch than master of panda server, run the following instead:
+
+```
+pip install git+https://github.com/PanDAWMS/panda-server.git@flin
+```
+
+where `flin` above can be replaced with the name of other branch to test.
+
+
 ### Install jedi
 
 ```
 pip install git+https://github.com/PanDAWMS/panda-jedi.git@python3
 ```
-where "python3" above can be replaced with the name of other branch to test.
+where `python3` above can be replaced with the name of other branch to test.
 
 ### Configurations
 
