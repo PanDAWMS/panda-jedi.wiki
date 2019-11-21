@@ -52,3 +52,5 @@ Next, source sysconfig env of panda server and jedi:
 ```
 
 Then one can go on following steps in [JEDI-test-scripts](https://github.com/PanDAWMS/panda-jedi/wiki/JEDI-test-scripts#create-a-task-in-deft) .
+
+!! Note the path of test scripts could be different due to the venv !!
