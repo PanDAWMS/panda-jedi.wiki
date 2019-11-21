@@ -6,6 +6,9 @@ Eventually all production/test servers will migrate to python 3, and some instal
 
 ###  Make python3 venv
 
+Make sure the node has python3. If not, try `yum install python3`.
+And,
+
 ```
 python3 -m venv /opt/jedi_python
 . /opt/jedi_python/bin/activate
