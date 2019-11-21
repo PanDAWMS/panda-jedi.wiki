@@ -1,6 +1,6 @@
 
 This doc is temporary to show how to build python3 test environment of jedi
-Eventually all production/test servers migrated to python 3.
+Eventually all production/test servers will migrate to python 3, and some installation/deployment part will be managed by puppet.
 
 ## Installation
 
