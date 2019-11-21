@@ -48,4 +48,4 @@ Next, source sysconfig env of panda server and jedi:
 . /etc/sysconfig/panda_jedi
 ```
 
-Then one can go on following steps in [https://github.com/PanDAWMS/panda-jedi/wiki/JEDI-test-scripts#create-a-task-in-deft](JEDI-test-scripts) .
+Then one can go on following steps in [JEDI-test-scripts](https://github.com/PanDAWMS/panda-jedi/wiki/JEDI-test-scripts#create-a-task-in-deft) .
