@@ -3,11 +3,49 @@ This doc is temporary to show how to build python3 test environment of jedi
 Eventually all production/test servers migrated to python 3.
 
 ## Installation
-Make python3 venv and install pandaserver
+
+###  Make python3 venv
 
 ```
 python3 -m venv /opt/jedi_python
-. /jedi_python/bin/activate
-pip install --upgrade pip pandaserver
+. /opt/jedi_python/bin/activate
 ```
-continued...
+
+### Install panda server
+
+```
+pip install --upgrade pip panda-server
+```
+!! Note that pip panda-server package may not be fully python3 compatible yet !!
+One needs to follow the updates of panda-server for this.
+
+
+### Install jedi
+
+```
+pip install git+https://github.com/PanDAWMS/panda-jedi.git@python3
+```
+where "python3" above can be replaced with the name of other branch to test.
+
+### Configurations
+
+Configure panda server and jedi the same way as on prod servers.
+
+Just note that `${VIRTUAL_VENV}` should be used in every line (e.g. in sysconfig conifgs) where python executable will be called.
+
+# Test
+
+First of all, make sure the venv is activated:
+
+```
+. /opt/jedi_python/bin/activate
+```
+
+Next, source sysconfig env of panda server and jedi:
+
+```
+. /etc/sysconfig/panda_server
+. /etc/sysconfig/panda_jedi
+```
+
+Then one can go on following steps in [https://github.com/PanDAWMS/panda-jedi/wiki/JEDI-test-scripts#create-a-task-in-deft](JEDI-test-scripts) .
