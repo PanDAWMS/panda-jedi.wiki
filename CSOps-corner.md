@@ -14,6 +14,11 @@ Apply puppet
 puppet agent -t
 ```
 
+Take a PanDA server out of load balancing
+```
+touch /etc/iss.nologin
+```
+
 ### Links
 PanDA configurations: https://gitlab.cern.ch/ai/it-puppet-module-vopandaconfig
 
