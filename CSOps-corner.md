@@ -20,5 +20,7 @@ touch /etc/iss.nologin
 ```
 
 ### Links
+
+Puppet templates: https://gitlab.cern.ch/ai/it-puppet-hostgroup-vopanda
 PanDA configurations: https://gitlab.cern.ch/ai/it-puppet-module-vopandaconfig
 
