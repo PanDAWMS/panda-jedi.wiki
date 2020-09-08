@@ -1,6 +1,5 @@
 
-This doc is temporary to show how to build python3 test environment of jedi
-Eventually all production/test servers will migrate to python 3, and some installation/deployment part will be managed by puppet.
+All production/test servers have been migrated to python 3, and some installation/deployment part are managed by puppet.
 
 ## Installation
 
@@ -19,7 +18,6 @@ python3 -m venv /opt/jedi_python
 ```
 pip install --upgrade pip panda-server
 ```
-!! Note that pip panda-server package may not be fully python3 compatible yet !!
 One needs to follow the updates of panda-server for this.
 
 
