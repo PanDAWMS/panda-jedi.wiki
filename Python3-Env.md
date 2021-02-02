@@ -33,6 +33,12 @@ where `flin` above can be replaced with the name of other branch to test.
 ### Install jedi
 
 ```
+pip install git+https://github.com/PanDAWMS/panda-jedi.git
+```
+
+Or with a specific branch if necessary:
+
+```
 pip install git+https://github.com/PanDAWMS/panda-jedi.git@python3
 ```
 where `python3` above can be replaced with the name of other branch to test.
