@@ -8,7 +8,7 @@ We are currently running a combination of CentOS7 and ALMA9 instances, while the
 
 ### Node aliases
 
-Our PanDA server nodes have the aliases `atlas-jedi-<2 digit number>.cern.ch`.
+Our JEDI nodes have the aliases `atlas-jedi-<2 digit number>.cern.ch`.
 
 CentOS7 nodes are currently `00` to `07`.
 ALMA9 nodes are currently `08`.
@@ -45,7 +45,7 @@ The first time you install the code, you will want to bring in all `atlasprod` d
 /opt/panda/bin/pip install panda-jedi[atlasprod]
 ```
 
-In order to install just the latest PanDA server code from github:
+In order to install just the latest JEDI code from github:
 
 ```
 /opt/panda/bin/pip install --no-deps --force-reinstall git+https://github.com/PanDAWMS/panda-jedi.git
