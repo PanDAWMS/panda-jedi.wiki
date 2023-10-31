@@ -64,9 +64,9 @@ systemctl enable panda_jedi.service
 
 You can also start/stop/restart the service like:
 ```
-# systemctl start panda_httpd.service
-# systemctl stop panda_httpd.service
-# systemctl restart panda_httpd.service
+# systemctl start panda_jedi.service
+# systemctl stop panda_jedi.service
+# systemctl restart panda_jedi.service
 ```
 
 Systemd will not print anything out to the console during a start. Instead you need to query the output by running:
