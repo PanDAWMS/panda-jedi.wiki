@@ -1,17 +1,11 @@
 ## Instance overview
 
 ### Operating systems and python versions
-We are currently running a combination of CentOS7 and ALMA9 instances, while the Linux future is being defined and we complete the migration.
-
-* CentOS7 nodes use python3.10
-* ALMA9 nodes use python3.11
+We are currently running ALMA9 instances with python3.11
 
 ### Node aliases
 
-Our JEDI nodes have the aliases `atlas-jedi-<2 digit number>.cern.ch`.
-
-CentOS7 nodes are currently `00` to `07`.
-ALMA9 nodes are currently `08`.
+Our JEDI nodes have the aliases `atlas-jedi-<2 digit number>.cern.ch` with the 2 digits going from 00-08.
 
 ## Installation
 
